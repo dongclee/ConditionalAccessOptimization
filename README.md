@@ -2,8 +2,6 @@
 
 **Microsoft Entra ID 조건부 액세스(Conditional Access) 최적화 도구**
 
-[English README](README.md)
-
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207.x-5391FE?logo=powershell&logoColor=white)
 ![Graph](https://img.shields.io/badge/Microsoft%20Graph-v1.0-0E8C8C)
 ![Version](https://img.shields.io/badge/version-1.0.4-0E2A47)
@@ -12,7 +10,7 @@
 
 **CA-Optimizer**는 Microsoft Graph로 모든 CA 정책을 읽어 **중첩 그룹 때문에 숨어 있는 중복**까지 찾아내고, 특정 사용자/그룹/디바이스 기준으로 분석한 뒤, **보안 수준을 유지하면서 더 적은 수의 정책**을 제안하는 PowerShell Menu Launcher 스크립트입니다. 분석 과정에서 사용자 로그인에는 아무런 영향을 주지 않습니다.
 
-![CA-Optimizer 개요](images/CA-Optimizer_v1.0.4_overview_ko.png)
+<img width="1920" height="1160" alt="CA-Optimizer_v1 0 4_overview_ko" src="https://github.com/user-attachments/assets/93127e9e-1980-48b7-92b3-f3e6f4f227ed" />
 
 ---
 
