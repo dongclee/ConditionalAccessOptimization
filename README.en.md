@@ -2,8 +2,6 @@
 
 **Conditional Access Optimization Toolkit for Microsoft Entra ID**
 
-[한국어 README](README.ko.md)
-
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207.x-5391FE?logo=powershell&logoColor=white)
 ![Graph](https://img.shields.io/badge/Microsoft%20Graph-v1.0-0E8C8C)
 ![Version](https://img.shields.io/badge/version-1.0.4-0E2A47)
@@ -12,7 +10,7 @@ Conditional Access (CA) policies pile up over the years: copies of copies, per-u
 
 **CA-Optimizer** is a single PowerShell menu launcher that reads every CA policy through Microsoft Graph, finds duplicate and overlapping settings (including the ones hidden by **nested groups**), analyses any user / group / device, and proposes a **smaller, verified policy set** — without changing a single sign-in.
 
-![CA-Optimizer overview](images/CA-Optimizer_v1.0.4_overview_en.png)
+<img width="1920" height="1160" alt="CA-Optimizer_v1 0 4_overview_en" src="https://github.com/user-attachments/assets/9033ab1d-114b-4408-8107-12541334da08" />
 
 ---
 
